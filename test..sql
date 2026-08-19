@@ -107,7 +107,7 @@ JOIN `order_items`
 ON `products`.`id` = `order_items`.`product_id`
 GROUP BY `products`.`product_name`
 ORDER BY SUM(`order_items`.`quantity`) DESC
-LIMIT 1;
+LIMIT 2;
 
 設問１６
 SELECT YEAR(`order_date`), MONTH(`order_date`),COUNT(`id`)
@@ -148,7 +148,7 @@ GROUP BY `users`.`name`;
 
 設問２１
 INSERT INTO `users` (`id`,`name`,`age`,`gender`,`created_at`)
-VALUES (6,'中村愛','25','female','2025-06-01');
+VALUES (6,'中村愛','25','女性','2025-06-01');
 
 
 設問２２
